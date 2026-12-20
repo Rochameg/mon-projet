@@ -1,7 +1,7 @@
 package sn.devops;
 
 /**
- * Hello world!
+ * Bonjour Jenkins!
  */
 public class App {
     public static void main(String[] args) {
